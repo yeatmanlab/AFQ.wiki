@@ -1,4 +1,4 @@
-# Automated fiber quantification (AFQ)
+# Automated fiber quantification (AFQ)#
 
 AFQ is designed to automatically identify major fiber tracts and quantify tissue properties along their trajectories.  The result is a "Tract Profile" of MRI parameters that can be used to study white matter tissue properties in healthy brains or quantify abnormalities in diseased brains.  In the future we hope to be able to automatically identify abnormalities in an individual and quantify that individual's risk for various functional consequences.  AFQ is based on the main mrDiffusion software package but hopefully at some point will be written as a standalone routine.  The main contributors to this project are [http://www.stanford.edu/~jyeatman Jason Yeatman], Bob Dougherty and Brian Wandell, however many others have contributed along the way.  The software is described in: 
    Yeatman JD, Dougherty RF, Myall NJ, Wandell BA, Feldman HM (2012) Tract Profiles of White Matter Properties:
@@ -8,7 +8,7 @@ The main steps in the AFQ analysis pipeline are briefly described below and each
 
 [[Image:TractProfiles.jpg]]
 
-## Download AFQ
+## Download AFQ##
 
 To run AFQ you must download '''[https://github.com/jyeatman/AFQ AFQ]''', '''[http://white.stanford.edu/newlm/index.php/Software#VISTASOFT vistasoft]''', and '''[http://www.fil.ion.ucl.ac.uk/spm/software/ spm]''' (spm5 or spm8 works) and add them to your '''[http://white.stanford.edu/newlm/index.php/Matlab#Paths MATLAB search path]'''. There are several options for downloading the software off of [https://github.com/jyeatman/AFQ Jason's github site]. '''[https://github.com/jyeatman/AFQ/archive/v0.1.zip v0.1]''' is the current stable release. 
 
@@ -29,7 +29,7 @@ And you can check which branch you are running by typing:
   git branch
 For more information on how branches work see the [http://git-scm.com/book/ch3-5.html git help page for remote branches.]
 
-##AFQ Tutorials
+## AFQ Tutorials
 
 I am working on writing a set of matlab tutorials demonstrating the different features of AFQ.  They will be posted as they are written.
 
@@ -41,12 +41,12 @@ I am working on writing a set of matlab tutorials demonstrating the different fe
 
 '''4''' [http://www.stanford.edu/~jyeatman/AFQ/doc/index.html Here is a complete list of AFQ functions]
 
-##AFQ Options
+## AFQ Options
 
 There are a number of options that can be changed in AFQ (however the defaults are most likely fine).  All the options for running AFQ are saved in the afq structure that is created with AFQ_Create. To change any of the options define the parameter to be changed and the value that it should be changed to using AFQ_Create.  All the parameters are described in AFQ_Create. In a matlab command window type
    edit AFQ_Create
 
-##3D Visualization
+## 3D Visualization
 
 AFQ contains a number of functions for rendering meshses of fiber tracts and cortical surfaces.  The below video was created using the code in the [http://www.stanford.edu/~jyeatman/AFQ/example/CortexAndFibersMovie.html CortexAndFibersMovie.m] tutorial which is included in the AFQ software release.
 
