@@ -7,7 +7,7 @@ Automating Fiber-Tract Quantification.  PLoS ONE 7(11): e49790. doi:10.1371/jour
 
 The main steps in the AFQ analysis pipeline are briefly described below and each one is linked to a detailed description of the function. AFQ requires that the data be [preprocessed in mrDiffusion with dtiInit](https://github.com/vistalab/vistasoft/blob/master/mrDiffusion/dtiInit/dtiInit.m) to create a dt6.mat file (or processed in another software program and imported into mrDiffusion format). An [http://www.stanford.edu/~jyeatman/AFQ/example/AFQ_example.html example] of how to analyze a dataset with AFQ. [http://www.stanford.edu/~jyeatman/AFQ/doc/functions/AFQ_run.html AFQ_run] is the main routine that will analyze a group of subjects.  The example that is described in the [http://www.stanford.edu/~jyeatman/AFQ/doc/functions/AFQ_run.html help for AFQ_run] will analyze an example data set that is provided with AFQ. Inputs into [http://www.stanford.edu/~jyeatman/AFQ/doc/functions/AFQ_run.html AFQ_run] are a cell array of paths to subject's DTI data and if there are two groups of subjects a vector of 0s and 1s identifying subjects as patients (1) or controls (0).  If two groups are provided AFQ_run will output plots of the normal range of the desired diffusion measurement (FA, RD etc.) along each of 20 major fiber tracts.  Each subject that is outside this normal range on a given tract will be flagged and plotted with respect to the controls. It will also automatically perform group comparisons for each Tract Profile and plot out the results.  If only one group of subjects is provided then the segmented fiber groups and Tract Profiles will be returned.
 
-![Tract Profiles](https://github.com/yeatmanlab/AFQ/blob/master/tutorials/images/TractProfiles.jpgg)
+![Tract Profiles](https://github.com/yeatmanlab/AFQ/blob/master/tutorials/images/TractProfiles.jpg)
 
 
 ## Download AFQ
@@ -52,7 +52,7 @@ There are a number of options that can be changed in AFQ (however the defaults a
 
 AFQ contains a number of functions for rendering meshses of fiber tracts and cortical surfaces.  The below video was created using the code in the [http://www.stanford.edu/~jyeatman/AFQ/example/CortexAndFibersMovie.html CortexAndFibersMovie.m] tutorial which is included in the AFQ software release.
 
-[[Image:FibersMovie.gif]]
+![3D Rotating Brain](http://www.jasonyeatman.com/wp-content/uploads/FibersMovie_3Dvis.gif)
 
 AFQ contains a number of tools to visualize data on a mesh of the cortical surface. See the page of [[AFQ Cortical Meshes]] for some examples of the tools.
 
