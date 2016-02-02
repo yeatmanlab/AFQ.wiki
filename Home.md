@@ -12,7 +12,7 @@ The main steps in the AFQ analysis pipeline are briefly described below and each
 
 ## Download AFQ
 
-To run AFQ you must download '''[https://github.com/jyeatman/AFQ AFQ]''', '''[http://white.stanford.edu/newlm/index.php/Software#VISTASOFT vistasoft]''', and '''[http://www.fil.ion.ucl.ac.uk/spm/software/ spm]''' (spm5 or spm8 works) and add them to your '''[http://white.stanford.edu/newlm/index.php/Matlab#Paths MATLAB search path]'''. There are several options for downloading the software off of [https://github.com/jyeatman/AFQ Jason's github site]. '''[https://github.com/jyeatman/AFQ/archive/v0.1.zip v0.1]''' is the current stable release. 
+To run AFQ you must download [AFQ](https://github.com/yeatmanlab/AFQ), [vistasoft](https://github.com/vistalab/vistasoft), and [spm5 or spm8](http://www.fil.ion.ucl.ac.uk/spm/software/) and add them to your [MATLAB search path](http://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html?refresh=true), preferably by creating a startup.m file. There are several options for downloading the software off of the [Yeatman Lab github site](https://github.com/yeatmanlab/AFQ). [v1.2 is the current stable release](https://github.com/yeatmanlab/AFQ/releases/tag/v1.2). 
 
 Another (highly recommended) option is to [http://gitref.org/creating/ '''clone'''] AFQ using [http://git-scm.com/ '''git''']. Git can easily be [http://git-scm.com/downloads installed] on macs or windows and is already installed on most linux machines.The benefit to using git is that you can track changes to the AFQ software and make sure you are working with the most up to date version. To get AFQ with git open your terminal window, then type:
    git clone https://github.com/jyeatman/AFQ.git
