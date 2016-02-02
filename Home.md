@@ -9,6 +9,7 @@ The main steps in the AFQ analysis pipeline are briefly described below and each
 
 ![Tract Profiles](images/TractProfiles.jpg)
 
+
 ## Download AFQ
 
 To run AFQ you must download '''[https://github.com/jyeatman/AFQ AFQ]''', '''[http://white.stanford.edu/newlm/index.php/Software#VISTASOFT vistasoft]''', and '''[http://www.fil.ion.ucl.ac.uk/spm/software/ spm]''' (spm5 or spm8 works) and add them to your '''[http://white.stanford.edu/newlm/index.php/Matlab#Paths MATLAB search path]'''. There are several options for downloading the software off of [https://github.com/jyeatman/AFQ Jason's github site]. '''[https://github.com/jyeatman/AFQ/archive/v0.1.zip v0.1]''' is the current stable release. 
