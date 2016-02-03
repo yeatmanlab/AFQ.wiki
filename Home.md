@@ -34,13 +34,13 @@ We are constantly adding more function to improve the AFQ software: For more inf
 
 ## AFQ Tutorials
 
-I am working on writing a set of matlab tutorials demonstrating the different features of AFQ.  They will be posted as they are written.
+There are a number of **[tutorials**](https://github.com/yeatmanlab/AFQ/tree/master/tutorials) that give examples of different uses of AFQ. We invite users to submit their tutorials!
 
 **1.** To run the full AFQ pipeline on one or 2 groups of subjects see [**help AFQ_run**](https://github.com/yeatmanlab/AFQ/blob/master/functions/AFQ_run.m)
 
-**2.** For an example of how to track, segment, clean, analyze and visualize fiber groups in an individual subject see [**AFQ_example.m**](https://github.com/yeatmanlab/AFQ/blob/master/tutorials/AFQ_example.m)
+**2.** For an example of how to track, segment, clean, analyze and visualize fiber groups in an individual subject see [**AFQ_example.m**](http://yeatmanlab.github.io/AFQ/tutorials/AFQ_example)
 
-**3.** Statistical tests can be rendered on a fiber groups Tract Profile. For an example of how to do an independent samples T-test and visualize the T statistics along the Tract Profiles see [**AFQ_example_GroupComparison.m**](https://github.com/yeatmanlab/AFQ/blob/master/tutorials/AFQ_example_GroupComparison.m)
+**3.** Statistical tests can be rendered on a fiber groups Tract Profile. For an example of how to do an independent samples T-test and visualize the T statistics along the Tract Profiles see [**AFQ_example_GroupComparison.m**](http://yeatmanlab.github.io/AFQ/tutorials/AFQ_example_GroupComparison)
 
 **4.** There are many functions within AFQ that are not described here but contain extensive documentation within the help of the function: [**See AFQ functions here**](https://github.com/yeatmanlab/AFQ/tree/master/functions) and [**visualization tools here**](https://github.com/yeatmanlab/AFQ/tree/master/3Dmesh)
 
