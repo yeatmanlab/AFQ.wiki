@@ -34,7 +34,7 @@ We are constantly adding more function to improve the AFQ software: For more inf
 
 ## AFQ Tutorials
 
-There are a number of **[tutorials**](https://github.com/yeatmanlab/AFQ/tree/master/tutorials) that give examples of different uses of AFQ. We invite users to submit their tutorials!
+There are a number of [**tutorials**](https://github.com/yeatmanlab/AFQ/tree/master/tutorials) that give examples of different uses of AFQ. We invite users to submit their tutorials!
 
 **1.** To run the full AFQ pipeline on one or 2 groups of subjects see [**help AFQ_run**](https://github.com/yeatmanlab/AFQ/blob/master/functions/AFQ_run.m)
 
