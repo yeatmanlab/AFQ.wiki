@@ -9,6 +9,8 @@ AFQ is described in
 
 See the discussion [AFQ Google Group](https://groups.google.com/forum/?fromgroups#!forum/automated-fiber-quantification-afq) for more information and find help from other users. 
 
+Return to [the vistasoft wiki pages](https://github.com/vistalab/vistasoft/wiki).
+
 ## The software
 
 At present, AFQ uses functions from mrDiffusion, a component of vistasoft. We plan to implement AFQ in a docker container that can be invokved as a standalone routine. The AFQ pipeline is briefly described below. The main steps in the pipeline are linked to a detailed description of the function. 
