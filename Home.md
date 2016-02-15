@@ -1,4 +1,4 @@
-# Automated fiber quantification (AFQ)
+## Automated fiber quantification (AFQ)
 
 **AFQ** automatically identifies the core of major fiber tracts and quantifies the tissue properties in the voxels near these tract cores.  The analysis yields a set of "Tract Profiles", which are tissue property measurements at 100 samples positions from the start to the end of the tract.  There is one profile for each tract and tissue property type. The tract profiles can be used to characterize white matter properties in healthy brains or quantify abnormalities in diseased brains.  Through the use of [neuroinformatics tools](http://scitran.github.io), we plan to automatically identify abnormalities in an individual and quantify that individual's risk for various functional consequences. 
 
@@ -6,6 +6,10 @@ AFQ is described in
 
 >Yeatman JD, Dougherty RF, Myall NJ, Wandell BA, Feldman HM (2012) Tract Profiles of White Matter Properties:
 >Automating Fiber-Tract Quantification.  PLoS ONE 7(11): e49790. doi:10.1371/journal.pone.0049790 
+
+See the discussion [AFQ Google Group](https://groups.google.com/forum/?fromgroups#!forum/automated-fiber-quantification-afq) for more information. 
+
+## The software
 
 At present, AFQ uses functions from mrDiffusion, a component of vistasoft. We plan to implement AFQ in a docker container that can be invokved as a standalone routine. The AFQ pipeline is briefly described below. The main steps in the pipeline are linked to a detailed description of the function. 
 
@@ -106,7 +110,7 @@ Export all the tract profiles as a .csv file that can be read into MS Excel or S
 
 ##User Notes
 
-Discussion ongoing in the [AFQ Google Group](https://groups.google.com/forum/?fromgroups#!forum/automated-fiber-quantification-afq). If you have questions, chances are they have been answered here.
+
 
 1. Function for coregistering Tract Profiles is in development but has not been fully tested yet
 
