@@ -7,7 +7,7 @@ AFQ is described in
 >Yeatman JD, Dougherty RF, Myall NJ, Wandell BA, Feldman HM (2012) Tract Profiles of White Matter Properties:
 >Automating Fiber-Tract Quantification.  PLoS ONE 7(11): e49790. doi:10.1371/journal.pone.0049790 
 
-See the discussion [AFQ Google Group](https://groups.google.com/forum/?fromgroups#!forum/automated-fiber-quantification-afq) for more information. 
+See the discussion [AFQ Google Group](https://groups.google.com/forum/?fromgroups#!forum/automated-fiber-quantification-afq) for more information and find help from other users. 
 
 ## The software
 
