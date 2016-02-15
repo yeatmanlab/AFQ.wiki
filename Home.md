@@ -1,6 +1,6 @@
 # Automated fiber quantification (AFQ)
 
-**AFQ** automatically identifies the core of major fiber tracts and quantifies the tissue properties in the voxels near these tract cores.  The result of the analysis is a set of "Tract Profiles", with one profile for each tract and tissue property type. The tract profiles can be used to study white matter properties in healthy brains or quantify abnormalities in diseased brains.  Through the use of [neuroinformatics tools](http://scitran.github.io), we plan to automatically identify abnormalities in an individual and quantify that individual's risk for various functional consequences. 
+**AFQ** automatically identifies the core of major fiber tracts and quantifies the tissue properties in the voxels near these tract cores.  The analysis yields a set of "Tract Profiles", which are tissue property measurements at 100 samples positions from the start to the end of the tract.  There is one profile for each tract and tissue property type. The tract profiles can be used to characterize white matter properties in healthy brains or quantify abnormalities in diseased brains.  Through the use of [neuroinformatics tools](http://scitran.github.io), we plan to automatically identify abnormalities in an individual and quantify that individual's risk for various functional consequences. 
 
 AFQ is described in
 
