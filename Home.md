@@ -4,8 +4,8 @@
 
 AFQ is described in
 
-Yeatman JD, Dougherty RF, Myall NJ, Wandell BA, Feldman HM (2012) Tract Profiles of White Matter Properties:
-Automating Fiber-Tract Quantification.  PLoS ONE 7(11): e49790. doi:10.1371/journal.pone.0049790 
+>Yeatman JD, Dougherty RF, Myall NJ, Wandell BA, Feldman HM (2012) Tract Profiles of White Matter Properties:
+>Automating Fiber-Tract Quantification.  PLoS ONE 7(11): e49790. doi:10.1371/journal.pone.0049790 
 
 At present, AFQ uses functions from mrDiffusion, a component of vistasoft. We plan to implement AFQ in a docker container that can be invokved as a standalone routine. The AFQ pipeline is briefly described below. The main steps in the pipeline are linked to a detailed description of the function. 
 
