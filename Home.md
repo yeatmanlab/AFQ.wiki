@@ -110,12 +110,21 @@ Render a fiber group and Tract Profile in 3-D.
 
 Export all the tract profiles as a .csv file that can be read into MS Excel or SPSS
 
-##User Notes
+##Analyzing quantitative MRI data with AFQ
 
+AFQ will generate Tract Profiles of tissue properties for any data type that is saved as a nifti image and coregistered to the DWI data. To add aditional maps to your AFQ analysis you must add paths to the relevant image for each subject. First you have to create an afq structure with a cell array of paths to each subject's dt6.mat directory (sub_dirs) and a binary vector defining patients and controls (sub_group). This is where all the subsequent computations will be saved.
 
+    afq = AFQ_Create( 'sub_dirs', sub_dirs, 'sub_group', sub_group);
 
-1. Function for coregistering Tract Profiles is in development but has not been fully tested yet
+Then you can use the AFQ_set command to add additional maps to the structure. You first need to create a cell array of paths to each subjects image.
 
-2. Making Tract Profiles for the full tract is not yet recommended. To do this Tract Profiles need to be coregistered across subjects and some subjects tracts must be flipped to make sure that their start and endpoints are consistent.  This will be implemented soon.
+    for ii = 1:length(sub_dirs), t1Path{ii} = fullfile(sub_dirs{ii}, 't1_map.nii.gz'), end
+    afq = AFQ_set(afq, 'images', t1Path);
 
-3. Tract volume calculations are currently being done based on the covariance matrix at each point. This method is noisy and will be improved in subsequent releases.
+Now when you run AFQ Tract Profiles for these maps will automatically be computed and added to the AFQ structure:
+
+    afq = AFQ_run(sub_dirs, sub_group, afq);
+
+The values of the tract profiles will be saved based on the name of the image (eg. t1_map). They can be accessed in the afq structure using the AFQ_get command:
+
+    vals = AFQ_get(afq, 'Left Arcuate' , 't1_map')
