@@ -136,3 +136,7 @@ The default in AFQ is to use tensor based deterministic tractograpy. While this 
 If you use mrtrix to track a whole-brain connectome for each subject, rename the file properly ('WholeBrainFG') and place it in each subject's fibers directory, then AFQ will automatically use these fibers. You can also point AFQ to wholebrain fiber groups with another name by editing the paths within the afq structure (afq.files.fibers.wholebrain).
 
 Also see [here](https://github.com/vistalab/vistasoft/tree/master/fileFilters/mrtrix) for importing fibers already tracked in mrTrix.
+
+Recent revisions of AFQ allow you to use mrtrix by setting one parameter in the AFQ structure:
+    AFQ_Create(.....'computeCSD', 1)
+With computeCSD=1 AFQ will automatically use mrtrix to fit the model and will use mrtrix for tractography. 
