@@ -138,5 +138,7 @@ If you use mrtrix to track a whole-brain connectome for each subject, rename the
 Also see [here](https://github.com/vistalab/vistasoft/tree/master/fileFilters/mrtrix) for importing fibers already tracked in mrTrix.
 
 Recent revisions of AFQ allow you to use mrtrix by setting one parameter in the AFQ structure:
-    AFQ_Create(.....'computeCSD', 1)
+
+    AFQ_Create(...,'computeCSD', 1)
+
 With computeCSD=1 AFQ will automatically use mrtrix to fit the model and will use mrtrix for tractography. 
