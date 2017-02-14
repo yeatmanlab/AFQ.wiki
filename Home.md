@@ -145,6 +145,7 @@ With computeCSD=1 AFQ will automatically use mrtrix to fit the model and will us
 
 ##Including subject metadata in the afq structure
 Subject characteristics, such as age, gender, clinical condition and behavioral scores, should be stored within the metadata field of the afq structure. For example, if you ran AFQ on four subjects who were 10, 12, 13 and 15 years of age, 2 males and 2 females:
+
     afq.metadata.age = [10, 12, 13, 15];
     afq.metadata.gender = {'Male', 'Male', 'Female', 'Female'};
 The order of the scores in afq.metadata should match the order of the subjects. For example afq.sub_dirs{1} should correspond to a 10 year old male in the above example. If metadata is entered in this way, there are a number of useful functions for data analysis
