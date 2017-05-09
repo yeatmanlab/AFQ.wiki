@@ -110,7 +110,7 @@ Render a fiber group and Tract Profile in 3-D.
 
 Export all the tract profiles as a .csv file that can be read into MS Excel or SPSS
 
-##Analyzing quantitative MRI data with AFQ
+## Analyzing quantitative MRI data with AFQ
 
 AFQ will generate Tract Profiles of tissue properties for any data type that is saved as a nifti image and coregistered to the DWI data. To add aditional maps to your AFQ analysis you must add paths to the relevant image for each subject. First you have to create an afq structure with a cell array of paths to each subject's dt6.mat directory (sub_dirs) and a binary vector defining patients and controls (sub_group). This is where all the subsequent computations will be saved.
 
