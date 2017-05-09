@@ -129,7 +129,7 @@ The values of the tract profiles will be saved based on the name of the image (e
 
     vals = AFQ_get(afq, 'Left Arcuate' , 't1_map')
 
-##Using AFQ to analyze fiber groups from mrTrix
+## Using AFQ to analyze fiber groups from mrTrix
 
 The default in AFQ is to use tensor based deterministic tractograpy. While this is approach sufficient for many applications, there are other instances where a more complicated diffusion model (e.g., CSD) or tractography algorithm (e.g., probabilistic) is desirable. Many of us like to work with mrtrix, and now vistasoft includes a set of tools to interface with mrtrix through MATLAB. mrtrix_init can be used to fit the CSD model and mrtrix_track can be used to estimate a whole-brain connectome with the algorithms included in mrtrix.
 
