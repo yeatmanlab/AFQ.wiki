@@ -143,7 +143,7 @@ Recent revisions of AFQ allow you to use mrtrix by setting one parameter in the 
 
 With computeCSD=1 AFQ will automatically use mrtrix to fit the model and will use mrtrix for tractography. 
 
-##Including subject metadata in the afq structure
+## Including subject metadata in the afq structure
 Subject characteristics, such as age, gender, clinical condition and behavioral scores, should be stored within the metadata field of the afq structure. For example, if you ran AFQ on four subjects who were 10, 12, 13 and 15 years of age, 2 males and 2 females:
 
     afq.metadata.age = [10, 12, 13, 15];
