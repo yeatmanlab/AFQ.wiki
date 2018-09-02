@@ -149,3 +149,9 @@ Subject characteristics, such as age, gender, clinical condition and behavioral 
     afq.metadata.age = [10, 12, 13, 15];
     afq.metadata.gender = {'Male', 'Male', 'Female', 'Female'};
 The order of the scores in afq.metadata should match the order of the subjects. For example afq.sub_dirs{1} should correspond to a 10 year old male in the above example. If metadata is entered in this way, there are a number of useful functions for data analysis
+
+## Coordinate space of fibers in AFQ
+
+By convention, we ac-pc align each subjects T1 anatomy and align the dMRI data to this ac-pc aligned anatomical image. This makes is so that the qto_xyz transform in the dMRI nifit transforms the data to millimeter coordinates centered around the anterior commissure. At the very least, this transform should roughly center the image. This is important for later steps that use this transform for various alignments The coordinates of all the fiber groups and core fibers in AFQ are in native x,y,z space. There are many ways to do this. One way is to use mrAnatAverageAcpcNifti to ac-pc align the T1 anatomy and then use dtiInit to process the dMRI data which will then be automatically aligned to the T1.
+
+This coordinate space is defined by the field in the dt6 xformToAcpc which takes image indices from the dti data and transforms them to millimeter coordinates. This field is equivalent to the qto_xyz field in the dti nifit image. Thus fiber coordinates can be negative and they can be non-integer. They can be non-integer because millimeter coordinates can be sampled at sub-milimeter resolution as is common in tractography algorithms for which the step size is a parameter that can be set. One implication of this is that the euclidean distance between points on two different fiber groups, or between a fiber node and the fiber core, can be calculated with units of millimeters.
